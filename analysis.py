@@ -7,7 +7,7 @@ df = pd.read_csv('data.csv', encoding='latin1', low_memory=False)
 x = df['no2'].dropna().values
 
 # r = 102303567
-a_r = 0.1
+a_r = 1.0
 b_r = 0.9
 
 z = x + a_r * np.sin(b_r * x)
